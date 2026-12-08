@@ -14,13 +14,13 @@
   ]},
 { "hdr": "76C", "rax": "7AC", "fcm1": true, "dbg": true, "cmd": {"22": "0210"}, "freq": 15,
   "signals": [
-    {"id": "HAVAL_FL_TIRE_P", "path": "Tires", "fmt": {           "len": 8, "max": 349,             "mul": 137, "div": 100,             "unit": "kilopascal" }, "name": "Front left tire pressure"},
-    {"id": "HAVAL_FL_TIRE_T", "path": "Tires", "fmt": {"bix": 8,  "len": 8, "max": 205, "min": -50,                         "add": -50, "unit": "celsius"    }, "name": "Front left tire temperature"},
-    {"id": "HAVAL_FR_TIRE_P", "path": "Tires", "fmt": {"bix": 16, "len": 8, "max": 349,             "mul": 137, "div": 100,             "unit": "kilopascal" }, "name": "Front right tire pressure"},
-    {"id": "HAVAL_FR_TIRE_T", "path": "Tires", "fmt": {"bix": 24, "len": 8, "max": 205, "min": -50,                         "add": -50, "unit": "celsius"    }, "name": "Front right tire temperature"},
-    {"id": "HAVAL_RL_TIRE_P", "path": "Tires", "fmt": {"bix": 32, "len": 8, "max": 349,             "mul": 137, "div": 100,             "unit": "kilopascal" }, "name": "Rear left tire pressure"},
-    {"id": "HAVAL_RL_TIRE_T", "path": "Tires", "fmt": {"bix": 40, "len": 8, "max": 205, "min": -50,                         "add": -50, "unit": "celsius"    }, "name": "Rear left tire temperature"},
-    {"id": "HAVAL_RR_TIRE_P", "path": "Tires", "fmt": {"bix": 48, "len": 8, "max": 349,             "mul": 137, "div": 100,             "unit": "kilopascal" }, "name": "Rear right tire pressure"},
+    {"id": "HAVAL_FL_TIRE_P", "path": "Tires", "fmt": {           "len": 8, "max": 349,             "mul": 137, "div": 100,             "unit": "kilopascal" }, "name": "Front left tire pressure",     "suggestedMetric": "frontLeftTirePressure"},
+    {"id": "HAVAL_FL_TIRE_T", "path": "Tires", "fmt": {"bix": 8,  "len": 8, "max": 205, "min": -50,                         "add": -50, "unit": "celsius"    }, "name": "Front left tire temperature",  "suggestedMetric": "frontLeftTireTemperature"},
+    {"id": "HAVAL_FR_TIRE_P", "path": "Tires", "fmt": {"bix": 16, "len": 8, "max": 349,             "mul": 137, "div": 100,             "unit": "kilopascal" }, "name": "Front right tire pressure",    "suggestedMetric": "frontRightTirePressure"},
+    {"id": "HAVAL_FR_TIRE_T", "path": "Tires", "fmt": {"bix": 24, "len": 8, "max": 205, "min": -50,                         "add": -50, "unit": "celsius"    }, "name": "Front right tire temperature", "suggestedMetric": "frontRightTireTemperature"},
+    {"id": "HAVAL_RL_TIRE_P", "path": "Tires", "fmt": {"bix": 32, "len": 8, "max": 349,             "mul": 137, "div": 100,             "unit": "kilopascal" }, "name": "Rear left tire pressure",      "suggestedMetric": "rearLeftTirePressure"},
+    {"id": "HAVAL_RL_TIRE_T", "path": "Tires", "fmt": {"bix": 40, "len": 8, "max": 205, "min": -50,                         "add": -50, "unit": "celsius"    }, "name": "Rear left tire temperature",   "suggestedMetric": "rearLeftTireTemperature"},
+    {"id": "HAVAL_RR_TIRE_P", "path": "Tires", "fmt": {"bix": 48, "len": 8, "max": 349,             "mul": 137, "div": 100,             "unit": "kilopascal" }, "name": "Rear right tire pressure",     "suggestedMetric": "rearRightTirePressure"},
     {"id": "HAVAL_RR_TIRE_T", "path": "Tires", "fmt": {"bix": 56, "len": 8, "max": 205, "min": -50,                         "add": -50, "unit": "celsius"    }, "name": "Rear right tire temperature"}
   ]},
 { "hdr": "782", "rax": "7C2", "fcm1": true, "dbg": true, "cmd": {"22": "6303"}, "freq": 0.25,
@@ -448,7 +448,7 @@
   ]},
 { "hdr": "7E0", "dbg": true, "cmd": {"22": "1702"}, "freq": 1,
   "signals": [
-    {"id": "HAVAL_BATTERY_VOLTAGE", "path": "Battery", "fmt": { "len": 8, "max": 31.875, "mul": 12.5, "div": 100, "unit": "volts" }, "name": "Battery voltage"}
+    {"id": "HAVAL_BATTERY_VOLTAGE", "path": "Battery", "fmt": { "len": 8, "max": 31.875, "mul": 12.5, "div": 100, "unit": "volts" }, "name": "Battery voltage", "suggestedMetric": "starterBatteryVoltage"}
   ]},
 { "hdr": "7E0", "dbg": true, "cmd": {"22": "210C"}, "freq": 1,
   "signals": [
